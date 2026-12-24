@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Abhijith K M
 
-<!--
-**abhijithkm05/abhijithkm05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer and creator of **[ShadowList](https://shadowlist.app)** — an offline-first, energy-based daily task manager, focus timer, micro-journal, and context-grounded Gemini AI coach for Web and Android.
 
-Here are some ideas to get you started:
+### Featured Project
+- **[ShadowList](https://shadowlist.app)** (`Web PWA` · `Android TWA`)
+  - Energy-first execution with an interactive Energy Dial & Low-Battery Rescue mode
+  - Local-only `.ics` calendar parsing (zero OAuth uploads) and full Markdown/JSON export
+  - Built with React, TypeScript, Vite, Tailwind CSS, Node.js, PostgreSQL, and Gemini AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Connect
+- **Website:** [shadowlist.app](https://shadowlist.app)
+- **LinkedIn:** [linkedin.com/in/abhijithkm05](https://www.linkedin.com/in/abhijithkm05/)
