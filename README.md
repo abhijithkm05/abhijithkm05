@@ -1,6 +1,6 @@
 # Hi, I'm Abhijith K M
 
-Software developer and creator of **[ShadowList](https://shadowlist.app)** — an offline-first, energy-based daily task manager, focus timer, micro-journal, and context-grounded Gemini AI coach for Web and Android.
+Software developer and creator of **[ShadowList](https://shadowlist.app)** - an offline-first, energy-based daily task manager, focus timer, micro-journal, and context-grounded Gemini AI coach for Web and Android.
 
 ### Featured Project
 - **[ShadowList](https://shadowlist.app)** (`Web PWA` · `Android TWA`)
