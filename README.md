@@ -11,3 +11,4 @@ Software developer and creator of **[ShadowList](https://shadowlist.app)** - an 
 ### Connect
 - **Website:** [shadowlist.app](https://shadowlist.app)
 - **LinkedIn:** [linkedin.com/in/abhijithkm05](https://www.linkedin.com/in/abhijithkm05/)
+- **Links:** [ShadowList](https://shadowlist.app) · [Crunchbase](https://www.crunchbase.com/organization/shadowlist) · [Peerlist](https://peerlist.io/abhijithkm/project/shadowlist) · [Indie Hackers](https://www.indiehackers.com/product/shadowlist) · [F6S](https://www.f6s.com/shadowlist) · [YouTube](https://www.youtube.com/@abhijithkm05) · [Product Hunt](https://www.producthunt.com/@abhijithkm05)
